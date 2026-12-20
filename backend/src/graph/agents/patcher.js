@@ -1,6 +1,6 @@
 import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
 import { z } from "zod";
-import { runSandboxTest } from "../../tools/sandboxTool.js";
+import { runSandboxTest } from "../../tools/sandBoxTool.js";
 
 // Strict JSON format for Patcher
 const PatcherSchema = z.object({
